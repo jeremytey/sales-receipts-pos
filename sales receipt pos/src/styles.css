@@ -400,7 +400,19 @@ nav a:hover {
   color: #7f8c8d;
   font-size: 0.9rem;
 }
+.view-receipts-btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  width: 100%;
+}
 
+.view-receipts-btn:hover {
+  background-color: #2980b9;
+}
 /* ============================================
    RECEIPT DETAIL PAGE
    ============================================ */

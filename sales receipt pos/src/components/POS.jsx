@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import {INVENTORY} from '../data/inventory.js';
 import { saveReceipt} from '../utils/db.js';
+import { Link } from 'react-router-dom';
 
 
 function POS() {
@@ -156,6 +157,12 @@ function POS() {
                         <button className="clear-cart-btn" onClick={clearCart}>
                         Clear Cart
                         </button>
+
+                        <Link to ="/receipts">
+                            <button className="view-receipts-btn">
+                                View Receipts
+                            </button>
+                        </Link>
                     </div>
                     </div>
                 </>
